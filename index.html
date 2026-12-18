@@ -366,12 +366,6 @@ footer :focus-visible{outline-color:#BFD0FF}
             View Full-Size Dashboard
           </a>
 
-          <a href="https://app.mavenanalytics.io/guided-projects/8c4fe9d3-e71c-4333-82a6-0c06ff1557a1#projectBrief"
-             target="_blank"
-             rel="noopener">
-            Maven Analytics Project Brief
-          </a>
-
         </div>
       </div>
     </article>
@@ -419,45 +413,209 @@ footer :focus-visible{outline-color:#BFD0FF}
 
     <!-- Mall Customer Segmentation Section -->
     <article class="lead" aria-labelledby="p5-h">
+
       <a class="shot ph p3"
          href="https://github.com/eboniethomas16/Elizabeth-Thomas-Portfolio/tree/main/Mall%20Customer%20Segmentation%20Data"
          target="_blank"
          rel="noopener"
-         aria-label="Open GITHUB: Mall Customer Segmentation Files">
+         aria-label="Open GitHub: Mall Customer Segmentation Project">
 
         <span>Mall Customer Segmentation</span>
       </a>
-<!--      <div class="shot ph p5"><span>Mall Customer Segmentation Analysis</span></div>-->
 
-      <div class="lead-body">
-        <h3 id="p5-h" style="text-align:center;">Mall Customer Segmentation Analysis: Unsupervised Machine Learning</h3>
+      <div class="lead-desc">
 
-        <p style="max-width:none;">Developed an unsupervised learning model that groups customers by demographic and spending
-          characteristics, producing interpretable audience profiles for more focused marketing and customer analysis.</p>
+        <h3 id="p5-h" style="text-align:center;">
+          Mall Customer Segmentation Analysis: Unsupervised Machine Learning
+        </h3>
+
+        <p>
+          <strong>Objective:</strong> Identify distinct customer segments
+          using demographic and spending characteristics to support
+          targeted marketing, customer retention and business growth
+          strategies. The analysis examines the age, gender, annual
+          income and spending scores of 200 mall customers.
+        </p>
+
+        <p>
+          <strong>Output:</strong> Developed multiple unsupervised
+          machine learning models using <strong>K-means clustering</strong>
+          to identify customer segments across different combinations
+          of demographic and spending attributes. Evaluated cluster
+          quality and stability using statistical diagnostic techniques
+          and developed interactive 3D visualisations to communicate
+          customer profiles and identify potential marketing opportunities.
+        </p>
 
         <h4 class="achievements-title">Technical Achievements</h4>
+
         <ul class="achievements">
-          <li>Used exploratory data analysis to examine distributions and relationships across customer age, annual income, spending score, and gender.</li>
-          <li>Trained K-means models and developed interactive Plotly visualizations to examine cluster centroids, segment sizes, and gender-specific customer patterns.</li>
+
+          <li>
+            Performed <strong>exploratory data analysis (EDA)</strong>
+            using descriptive statistics, distribution plots, regression
+            plots and gender-based comparisons to investigate relationships
+            between customer demographics and spending behaviour.
+          </li>
+
+          <li>
+            Developed multiple <strong>K-means clustering models</strong>
+            using Scikit-learn to evaluate different combinations of
+            age, annual income and spending score.
+          </li>
+
+          <li>
+            Designed a reusable cluster selection algorithm combining
+            the Elbow Method, relative improvements in inertia and
+            local peaks in silhouette scores to recommend suitable
+            numbers of customer segments.
+          </li>
+
+          <li>
+            Evaluated clustering quality using <strong>Silhouette
+            Analysis</strong>, including individual cluster scores,
+            average silhouette scores and cluster sizes.
+          </li>
+
+          <li>
+            Assessed model stability across different random
+            initialisations using the <strong>Adjusted Rand Index
+            (ARI)</strong> to evaluate the consistency of cluster
+            assignments.
+          </li>
+
+          <li>
+            Developed two-dimensional cluster visualisations with
+            decision boundaries and centroids using Matplotlib
+            and Seaborn.
+          </li>
+
+          <li>
+            Created interactive <strong>3D Plotly visualisations</strong>
+            to explore multidimensional customer segments, cluster
+            centroids and gender-specific spending patterns.
+          </li>
+
+          <li>
+            Compared male and female customer segments using centroid
+            distances and optimal cluster matching to identify
+            similarities and differences between customer profiles.
+          </li>
+
+          <li>
+            Translated machine learning outputs into interpretable
+            customer personas and actionable marketing recommendations
+            based on segment size, income and spending characteristics.
+          </li>
+
         </ul>
+
+        <h4 class="achievements-title">Key Results and Findings</h4>
+
+        <ul class="achievements">
+
+          <li>
+            Exploratory analysis indicated a negative relationship
+            between age and spending score, with younger customers
+            generally achieving higher spending scores than older
+            customers.
+          </li>
+
+          <li>
+            Annual income alone showed little overall linear
+            relationship with spending score, demonstrating the
+            importance of multidimensional customer segmentation.
+          </li>
+
+          <li>
+            Identified <strong>six customer segments</strong> using
+            age, annual income and spending score, achieving an
+            average silhouette score of <strong>0.452</strong> and
+            an Adjusted Rand Index of <strong>1.000</strong> across
+            two tested random initialisations.
+          </li>
+
+          <li>
+            The annual income and spending score model identified
+            <strong>five customer segments</strong> and achieved
+            an average silhouette score of <strong>0.554</strong>.
+            The age and spending score model identified four
+            customer segments with a silhouette score of
+            <strong>0.500</strong>.
+          </li>
+
+          <li>
+            <strong>Young, affluent high spenders (19.5%):</strong>
+            Identified as the primary marketing target, comprising
+            39 customers with an average age of 32.7 years,
+            annual income of $86,540 and spending score of 82.13.
+          </li>
+
+          <li>
+            <strong>High-income, low-spending customers (17.5%):</strong>
+            Identified as a potential reactivation opportunity,
+            with an average annual income of $88,230 but a
+            relatively low spending score of 17.29.
+          </li>
+
+          <li>
+            <strong>Moderate-spending customers (41.5%):</strong>
+            Two distinct age-based segments collectively represented
+            the largest proportion of customers, providing
+            opportunities for differentiated retention, cross-selling
+            and promotional campaigns.
+          </li>
+
+          <li>
+            <strong>Young, lower-income high spenders (11%):</strong>
+            Identified as a potential growth segment, with an average
+            age of 25.3 years and a high spending score of 79.36,
+            despite an average annual income of $25,730.
+          </li>
+
+          <li>
+            <strong>Lower-income, low-spending customers (10.5%):</strong>
+            Identified as a lower-priority segment for expensive
+            marketing campaigns, with potential for cost-effective
+            retention strategies.
+          </li>
+
+        </ul>
+
+
 
         <ul class="badges" aria-label="Technologies used">
           <li>Python</li>
           <li>Pandas</li>
           <li>NumPy</li>
+          <li>SciPy</li>
           <li>Scikit-learn</li>
-          <li>K-means clustering</li>
-          <li>Unsupervised learning</li>
-          <li>Exploratory data analysis</li>
-          <li>Customer analytics</li>
-          <li>Data visualization</li>
+          <li>Matplotlib</li>
+          <li>Seaborn</li>
+          <li>Plotly</li>
+          <li>K-means Clustering</li>
+          <li>Unsupervised Machine Learning</li>
+          <li>Silhouette Analysis</li>
+          <li>Adjusted Rand Index</li>
+          <li>Customer Analytics</li>
         </ul>
 
-        <!-- Add your repo link here when ready:
         <div class="links">
-          <a href="YOUR-REPO-URL" target="_blank" rel="noopener">View Source Code on GitHub</a>
+
+          <a href="https://github.com/eboniethomas16/Elizabeth-Thomas-Portfolio/tree/main/Mall%20Customer%20Segmentation%20Data"
+             target="_blank"
+             rel="noopener">
+            View Project on GitHub
+          </a>
+
+          <a href="https://github.com/eboniethomas16/Elizabeth-Thomas-Portfolio/blob/main/Mall%20Customer%20Segmentation%20Data/Mall%20Customer%20Segmentation%20Data.ipynb"
+             target="_blank"
+             rel="noopener">
+            View Python Notebook
+          </a>
+
         </div>
-        -->
+
       </div>
     </article>
 
@@ -577,66 +735,154 @@ footer :focus-visible{outline-color:#BFD0FF}
     </article>
 
 
-<!--Canopy Coverage Risks-->
+    <!-- Canopy Coverage Risks Section -->
     <article class="lead" aria-labelledby="p4-h">
+
       <a class="shot ph p4"
-         href="https://public.tableau.com/views/CanopyCoverageandtheRiskofBuildingHeatandFloodRiskinLondon/CanopyxHeatMap?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+         href="https://public.tableau.com/views/CanopyCoverageandtheRiskofBuildingHeatandFloodRiskinLondon/CanopyxHeatMap"
          target="_blank"
          rel="noopener"
          aria-label="Open dashboard: Canopy Coverage Risks">
 
-        <img src="https://github.com/eboniethomas16/Canopy-Coverage-Risks/blob/main/Dashboard_Screenshot.png?raw=true"
-             alt="Canopy Coverage Risks dashboard screenshot"
+        <img src="https://raw.githubusercontent.com/eboniethomas16/Canopy-Coverage-Risks/main/Dashboard_Screenshot.png"
+             alt="Canopy Coverage Risks Tableau dashboard"
              loading="lazy">
 
-        <span>Canopy Coverage Risks dashboard</span>
+        <span>Canopy Coverage Risks Dashboard</span>
       </a>
 
-      <div class="lead-body">
-        <h3 id="p3-h" style="text-align:center;">Canopy Coverage Risks Dashboard</h3>
+      <div class="lead-desc">
 
-        <p style="max-width:none;">
-          A <b>Tableau</b> dashboard analyzing how climate risks (building heat exposure and flood vulnerability) vary across London boroughs, and how canopy cover (tree coverage) may help mitigate those risks.
-          Includes spatial maps, correlation insights, and borough-level comparisons to explore the role of green infrastructure in urban livability.
+        <h3 id="p4-h" style="text-align:center;">
+          Canopy Coverage and Climate Risk in London:
+          Urban Environmental Analytics
+        </h3>
+
+        <p>
+          <strong>Objective:</strong> Investigate how climate-related risks,
+          specifically building heat exposure and flood vulnerability,
+          vary across London boroughs, and evaluate the relationship
+          between tree canopy coverage, climate resilience and urban
+          livability. The project explores how green infrastructure
+          could help mitigate environmental risks and inform
+          sustainable urban planning decisions.
         </p>
 
-        <ul class="badges">
-          <li>Tableau</li>
-          <li>SQL</li>
-          <li>Python</li>
+        <p>
+          <strong>Output:</strong> Developed an interactive
+          <strong>Tableau dashboard</strong> integrating environmental
+          risk indicators, tree canopy coverage and geospatial data.
+          The dashboard combines choropleth maps, scatter plots,
+          correlation trend lines and borough-level comparisons to
+          identify geographic disparities in climate vulnerability
+          and investigate relationships between urban greenery,
+          heat exposure and flood risk.
+        </p>
+
+        <h4 class="achievements-title">Technical Achievements</h4>
+
+        <ul class="achievements">
+
+          <li>
+            Integrated multiple publicly available environmental
+            datasets, including tree canopy coverage, building heat
+            risk, flood risk and London borough geographical boundaries.
+          </li>
+
+          <li>
+            Performed <strong>data cleaning, transformation and
+            integration</strong>, standardising borough identifiers,
+            handling missing values and creating consistent
+            borough-level aggregates.
+          </li>
+
+          <li>
+            Developed interactive <strong>geospatial visualisations</strong>
+            in Tableau to identify spatial disparities in canopy
+            coverage, building heat exposure and flood vulnerability
+            across London.
+          </li>
+
+          <li>
+            Created calculated fields to derive flood risk percentages
+            and building heat risk percentile rankings, enabling
+            meaningful comparisons between boroughs.
+          </li>
+
+          <li>
+            Applied <strong>exploratory correlation analysis</strong>
+            using scatter plots and trend lines to investigate the
+            relationship between tree canopy coverage and
+            environmental risk indicators.
+          </li>
+
+          <li>
+            Designed colour-coded risk categories and comparative
+            visualisations to communicate complex environmental
+            data through accessible visual analytics.
+          </li>
+
+          <li>
+            Translated analytical findings into recommendations
+            for sustainable urban planning, climate adaptation
+            and strategic investment in green infrastructure.
+          </li>
+
         </ul>
+
+        <h4 class="achievements-title">Key Findings</h4>
+
+        <ul class="achievements">
+
+          <li>
+            Tree canopy coverage can contribute to reducing the
+            urban heat island effect, particularly in densely
+            developed areas, although canopy coverage alone may
+            not substantially reduce building heat risk.
+          </li>
+
+          <li>
+            Trees and urban green spaces can contribute to flood
+            mitigation by absorbing rainfall and reducing surface
+            water runoff.
+          </li>
+
+          <li>
+            Strategic investment in parks, tree planting and
+            stormwater management infrastructure should consider
+            borough-specific environmental vulnerabilities.
+          </li>
+
+        </ul>
+
+        <ul class="badges" aria-label="Technologies used">
+          <li>Tableau</li>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Geospatial Analysis</li>
+          <li>Correlation Analysis</li>
+          <li>Data Visualisation</li>
+          <li>Environmental Analytics</li>
+        </ul>
+
+        <div class="links">
+
+          <a href="https://github.com/eboniethomas16/Canopy-Coverage-Risks"
+             target="_blank"
+             rel="noopener">
+            View Project on GitHub
+          </a>
+
+          <a href="https://public.tableau.com/views/CanopyCoverageandtheRiskofBuildingHeatandFloodRiskinLondon/CanopyxHeatMap"
+             target="_blank"
+             rel="noopener">
+            Explore Interactive Tableau Dashboard
+          </a>
+
+        </div>
+
       </div>
     </article>
-  </div>
-</section>
-<!--    <div class="cards">-->
-<!--      <article class="card" aria-labelledby="p5-h">-->
-<!--        <div class="ph p5" aria-hidden="true"><span>Screenshot: agent workflow diagram</span></div>-->
-<!--        <div class="card-body">-->
-<!--          <h3 id="p5-h">Agentic report assistant</h3>-->
-<!--          <p class="problem"><b>Problem solved:</b> Weekly status reports took hours to compile. An LLM workflow drafts them from project data, and a person approves each one.</p>-->
-<!--          <ul class="badges"><li>LLMs</li><li>Prompt engineering</li><li>JIRA</li></ul>-->
-<!--          <div class="links"><a href="https://github.com/eboniethomas16" target="_blank" rel="noopener">View on GitHub</a></div>-->
-<!--        </div>-->
-<!--      </article>-->
-<!--    </div>-->
-
-  <section id="skills" aria-labelledby="skills-h">
-    <div class="wrap">
-      <h2 id="skills-h" style="text-align:center;">Skills</h2>
-      <div class="skills">
-        <div class="skill-group"><h3>Programming</h3><ul><li>Python</li><li>Pandas</li><li>NumPy</li><li>SciPy</li><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>SQL</li><li>R</li></ul></div>
-        <div class="skill-group"><h3>Visualization and BI</h3><ul><li>D3.js</li><li>Power BI</li><li>Tableau</li><li>Plotly</li></ul></div>
-        <div class="skill-group"><h3>Data engineering and pipelines</h3><ul><li>Excel (advanced macros)</li><li>Power Query</li><li>Natural language processing</li></ul></div>
-        <div class="skill-group"><h3>Statistical modeling</h3><ul><li>A/B testing</li><li>Machine learning</li><li>Simple and multiple linear regression</li><li>Time series</li><li>Simulation</li></ul></div>
-        <div class="skill-group"><h3>Artificial intelligence</h3><ul><li>Prompt engineering</li><li>Agentic workflow design</li><li>LLM fine-tuning</li></ul></div>
-        <div class="skill-group"><h3>Project management</h3><ul><li>Agile</li><li>SCRUM</li><li>JIRA</li></ul></div>
-        <div class="skill-group"><h3>Supply planning</h3><ul><li>OM Partners (OMP+)</li><li>SAP S/4HANA</li></ul></div>
-        <div class="skill-group"><h3>Tools and platforms</h3><ul><li>Google Cloud</li><li>GitHub</li></ul></div>
-        <div class="skill-group"><h3>Other</h3><ul><li>JavaScript</li><li>HTML/CSS</li><li>VB.NET</li></ul></div>
-      </div>
-    </div>
-  </section>
 
 
   <section id="experience" aria-labelledby="exp-h">

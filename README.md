@@ -7,6 +7,14 @@ Welcome to my portfolio website, built to showcase my work in data science, AI, 
 
 ---
 
+## **Contact**
+
+📧 **Email:** eboniethomas16@gmail.com  
+🔗 **LinkedIn:** [https://www.linkedin.com/in/elizabeth-thomas0303/](https://www.linkedin.com/in/elizabeth-thomas0303/)  
+💻 **GitHub:** [https://github.com/eboniethomas16](https://github.com/eboniethomas16)  
+
+---
+
 ## **About This Portfolio**
 
 This portfolio is designed as a clean, interactive space where recruiters, hiring managers, and collaborators can explore my technical capabilities. It includes:
@@ -19,13 +27,15 @@ This portfolio is designed as a clean, interactive space where recruiters, hirin
 - Academic work from my MSc in Data Science at King’s College London  
 
 ---
-## **Contact**
 
-📧 **Email:** eboniethomas16@gmail.com  
-🔗 **LinkedIn:** [https://www.linkedin.com/in/elizabeth-thomas0303/](https://www.linkedin.com/in/elizabeth-thomas0303/)  
-💻 **GitHub:** [https://github.com/eboniethomas16](https://github.com/eboniethomas16)  
+## **Highlighted Technical Skills**
 
----
+- **Python**, **SQL**, **R**, **Machine Learning**, **NLP**, **Pandas**, **TensorFlow**, **PyTorch**
+- **D3.js**, **Tableau**, **Power BI**, **Plotly**  
+- **HTML**, **CSS**, **JavaScript**  
+- **Prompt Engineering**, **Agentic Workflow Design**, **LLM Fine‑Tuning**  
+- **SAP S/4HANA**, **OMP+**, **Power Query**, **Excel Automation**  
+- **Machine Learning**, **Regression Modeling**, **Time‑Series Analysis**
 
 ## **Featured Projects**
 
@@ -42,6 +52,25 @@ Developed a modular Python and NLP pipeline to integrate millions of GDELT crime
 **Unsupervised Machine Learning | Customer Analytics**
 
 Applied K-means clustering to customer age, annual income, spending score, and gender data to identify distinct customer segments. Used exploratory analysis and interactive 3D Plotly visualizations to compare cluster characteristics, examine gender-based patterns, and translate model outputs into actionable customer profiles for targeted marketing.
+
+
+**Overview**
+
+Applied K-means clustering to 200 mall customers to identify customer segments and support targeted marketing strategies.
+
+**Technical Achievements**
+
+- Performed exploratory data analysis.
+- Developed a cluster selection algorithm using inertia and silhouette scores.
+- Evaluated cluster stability using the Adjusted Rand Index (ARI).
+- Created interactive 2D and 3D cluster visualisations.
+
+**Key Findings**
+
+- Identified six customer segments with a silhouette score of 0.452 and ARI of 1.000 across two tested initialisations.
+- Young, affluent high spenders (19.5%) represent the primary marketing target.
+- Moderate spenders (41.5%) present retention and growth opportunities.
+- High-income, low spenders (17.5%) present reactivation opportunities.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, K-means clustering, Plotly, exploratory data analysis
 
@@ -83,28 +112,8 @@ Integrated multi-year canopy coverage, property flood-risk, and building heat-ri
 
 **Technologies:** Tableau, Excel, data integration, geospatial analysis, calculated fields, regression analysis
 
----
 
-## **Technical Skills Highlighted**
 
-- **Python**, **SQL**, **R**, **Machine Learning**, **NLP**, **Pandas**, **TensorFlow**, **PyTorch**
-- **D3.js**, **Tableau**, **Power BI**, **Plotly**  
-- **HTML**, **CSS**, **JavaScript**  
-- **Prompt Engineering**, **Agentic Workflow Design**, **LLM Fine‑Tuning**  
-- **SAP S/4HANA**, **OMP+**, **Power Query**, **Excel Automation**  
-- **Machine Learning**, **Regression Modeling**, **Time‑Series Analysis**
 
----
-
-## **Purpose of This Site**
-
-I created this portfolio to provide a clear, accessible view of my work for:
-
-- Job applications  
-- Recruiters and hiring managers  
-- Collaborators and research partners  
-- Anyone interested in data‑driven storytelling and AI‑powered analytics  
-
----
 
 
